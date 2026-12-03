@@ -18,6 +18,9 @@ profile::wmcs::novaproxy::xff_fqdns:
 - accounts.wmcloud.org
 - accounts-dev.wmflabs.org
 - accounts-dev.wmcloud.org
+- docker-registry.svc.toolforge.org
+- docker-registry.tools.wmflabs.org
+- docker-registry.wmcloud.org
 - google-api-proxy.wmflabs.org
 - googlevision-api-proxy.wmflabs.org
 - utrs-beta.wmflabs.org
