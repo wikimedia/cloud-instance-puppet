@@ -98,7 +98,14 @@ profile::wmcs::novaproxy::supported_zones:
     shared: false
   tools.wmflabs.org.:
     acmechief_cert: customtools-legacy
+    apex: true
     id: eae60a3b-a0df-47b2-9492-5fab480514fe
+    project: tools
+    shared: false
+  toolserver.org.:
+    acmechief_cert: customtools-legacy
+    apex: true
+    id: 934faef1-d3c3-48a3-a1a9-bcd674bf6905
     project: tools
     shared: false
   wiki.beta.math.wmcloud.org.:
