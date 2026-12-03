@@ -2300,10 +2300,10 @@ cache::nodes:
     eqiad:
     - deployment-cp-upload09.deployment-prep.eqiad1.wikimedia.cloud
 cache_hosts:
-- 172.16.19.232
-- 2a02:ec80:a000:1::2f3
-- 172.16.17.55
-- 2a02:ec80:a000:1::31d
+- 172.16.20.180
+- 2a02:ec80:a000:1::514
+- 172.16.19.131
+- 2a02:ec80:a000:1::51f
 - 172.16.17.206
 - 2a02:ec80:a000:1::411
 - 172.16.19.48
