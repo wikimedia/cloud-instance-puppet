@@ -89,6 +89,8 @@ profile::acme_chief::certificates:
     SNI:
     - tools.wmflabs.org
     - '*.tools.wmflabs.org'
+    - toolserver.org
+    - '*.toolserver.org'
     authorized_regexes:
     - ^.+\.project-proxy\.eqiad1\.wikimedia\.cloud$
     challenge: dns-01
