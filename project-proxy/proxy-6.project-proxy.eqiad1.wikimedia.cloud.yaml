@@ -1,4 +1,0 @@
-profile::firewall::provider: nftables
-profile::wmcs::novaproxy::backend_http_conn_limit: 7500
-profile::wmcs::novaproxy::backend_https_conn_limit: 2500
-profile::wmcs::novaproxy::enable_requestctl: false
