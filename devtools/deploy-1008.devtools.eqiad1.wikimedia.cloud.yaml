@@ -16,10 +16,136 @@ profile::openstack::eqiad1::cumin::project_masters:
 profile::openstack::eqiad1::cumin::project_pub_key: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMw8mbG4loPs68BQHLthEQr3qHy9XY4j+DYua0usuxmZ
   root@cumin-master-1001
 profile::pki::client::ensure: present
+profile::puppet::agent::puppetserver_ca_cert: '-----BEGIN CERTIFICATE-----
+
+  MIIFgzCCA2ugAwIBAgIBAjANBgkqhkiG9w0BAQsFADApMScwJQYDVQQDDB5QdXBw
+
+  ZXQgUm9vdCBDQTogODQyZDc5OGMwYzU2ZGEwHhcNMjUwMjE3MjIwMzI2WhcNNDAw
+
+  MjE1MjIwMzMyWjBHMUUwQwYDVQQDDDxQdXBwZXQgQ0E6IHB1cHBldG1hc3Rlci0x
+
+  MDAzLmRldnRvb2xzLmVxaWFkMS53aWtpbWVkaWEuY2xvdWQwggIiMA0GCSqGSIb3
+
+  DQEBAQUAA4ICDwAwggIKAoICAQCujpAjPi98Lxud3Wq/Aq2eis85VXilqiTYq+YF
+
+  bU6y8VrTnSyxYeZFWlmmSFFdipjKqNrVVxx4U+obmUfrcVEZLaQ6G1qUt5LkbeLv
+
+  LZrAD0hjgf7veNTGW9JH16uB2mhgAML8eAnqnOL0I7EAzf0/165ph7vrf5sPx1r4
+
+  L+qo0NGHGdwtv16qImRtVHXi1HtN1sMtkFQyOIDJjSqgxSeuVnc5MXmHckaNl4jq
+
+  TGGymioXVkUJl2JM0jITsLqeZJYUHaTskE95RUxgsVGsgT1dycQVMv818MSFt7DL
+
+  qoM7haT/nc9YratIsxNX683FkjziXpnhNsZJDovatcEuKyFLaI2llipZY3kj6s/f
+
+  U7qFy260JUnM8cYShWCOpEUlnS673czbJ2QSRVQMvAI78dUSHMH/jAPbvOSsiPIs
+
+  cf8TeNisZSbv71zaD8JBhcDvgK24a8CukeHb2tbRDlxxPKI7GS9F8/kDIuepcBAl
+
+  5hTDf9lte/YH0UhoDoblzhJIJsNpcLuuZaKQrw0/21VyUUtcKch9fCa3NLc0tVrV
+
+  CKoSh7LpLiqleImg7VgQMTuj4vasGd5gDufS8FIbx2f7DR6UuvOn71ZmrD9XV/VR
+
+  vfMTDjdiXOJmp2b7iOKN7TepGQikeRgavGaCZq4USx5nvTgNV2OVmnp6smp/VxWW
+
+  IjZPwwIDAQABo4GXMIGUMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQDAgEG
+
+  MB0GA1UdDgQWBBRKjuOt3Z8SzTysnqv9hFIukOGwaTAxBglghkgBhvhCAQ0EJBYi
+
+  UHVwcGV0IFNlcnZlciBJbnRlcm5hbCBDZXJ0aWZpY2F0ZTAfBgNVHSMEGDAWgBRA
+
+  QxgWQrGz1lT81XhqY8h0B92LHzANBgkqhkiG9w0BAQsFAAOCAgEATIcmgUniTF0R
+
+  Xp/Mync/5ey4tTemzxUhphCZcK9RpKiNFlu5bo1tdAnsgHcLQT7OQZ7JpaaF7EnR
+
+  1qR5YtLlFdomwSSDMOuIfYshKsh6c0whoGQLe6fdKd/kFNezxlAtZ1VdnpcRN3Oo
+
+  N9dRcc2/NCADvgGwMxrjzlRRal8qRuzYmwcWpvid7Abq7wBmaOq28jfRqGAHaLPl
+
+  JqHLdZ59w/rB358DUY5B9DjOinWVm/ss6gBFe2l4uzPDKNlnCH7xWPtCy3sQO3tS
+
+  1SvaZrYXfeOPz6ILJ4eW2xrhtx0JLEHo8nQdFJykfsICDz8bTTV1vtdFk7XTwUQ4
+
+  TZ0Y6x5Gdbt/x5e18Xrg6pmejtYFVqkV02aEdUGC+1joe+zsVNw7EMFJ3MghmB7i
+
+  AMtDd+V784LsGLgVUoOg2LuqBWji2x3AgNLZX1yEx4qDdK6KXJgS6iwHzYCiio6U
+
+  Rl8jyWZ9oBpJHalgo4/ANgprqmaXccysz1Kd89WMXIpI20v9HscnD92CWo20ywhS
+
+  GmCoqkfrOHs+aHse5Gu2HS6Q5a/WkYxlcoG+GvC3nccp0ZLyOqL3DWzGpnBRKGLV
+
+  EOr8xQIvh9e07k4VyTKPKJ5s2mwMD9+ZMWnF+rssaffL+04eogLez0rZPDqEbDj/
+
+  Z3uE6/vuclLKFaQ+e1KHBJ6bkCfqbYI=
+
+  -----END CERTIFICATE-----
+
+  -----BEGIN CERTIFICATE-----
+
+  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
+
+  -----END CERTIFICATE-----'
 profile::tlsproxy::envoy::global_cert_name: deploy-1008.devtools.eqiad1.wikimedia.cloud
 profile::tlsproxy::envoy::ssl_provider: cfssl
 profile::tlsproxy::envoy::upstream_sni: null
 profile::tlsproxy::envoy::upstream_tls: false
+puppetmaster: puppetmaster-1003.devtools.eqiad1.wikimedia.cloud
 scap::dsh::scap_masters:
 - deploy-1008.devtools.eqiad1.wikimedia.cloud
 statsd: 127.0.0.1:8125
