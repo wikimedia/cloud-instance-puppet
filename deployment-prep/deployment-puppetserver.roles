@@ -2,3 +2,4 @@
 - profile::conftool::master
 - profile::ssh::ca
 - profile::puppetserver::volatile
+- geoip::data::maxmind
