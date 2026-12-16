@@ -4,12 +4,10 @@ profile::base::puppet::dns_alt_names:
 - tools-k8s-etcd-30.tools.eqiad1.wikimedia.cloud
 - tools-k8s-etcd-31.tools.eqiad1.wikimedia.cloud
 profile::puppet::agent::dns_alt_names:
-- tools-k8s-etcd-30.tools.eqiad1.wikimedia.cloud
 - tools-k8s-etcd-32.tools.eqiad1.wikimedia.cloud
 - tools-k8s-etcd-33.tools.eqiad1.wikimedia.cloud
 - tools-k8s-etcd-34.tools.eqiad1.wikimedia.cloud
 profile::toolforge::k8s::etcd_nodes:
-- tools-k8s-etcd-30.tools.eqiad1.wikimedia.cloud
 - tools-k8s-etcd-32.tools.eqiad1.wikimedia.cloud
 - tools-k8s-etcd-33.tools.eqiad1.wikimedia.cloud
 - tools-k8s-etcd-34.tools.eqiad1.wikimedia.cloud
