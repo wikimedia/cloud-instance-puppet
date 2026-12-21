@@ -6,9 +6,6 @@ ldap:
   rw-server: localhost
   rw-server-fallback: localhost
 profile::debmonitor::client::ensure: present
-profile::idp::cas_extra_properties:
-  cas.audit.engine.alternate-client-addr-header-name: ''
-  cas.authn.oidc.discovery.claims-parameter-supported: 'false'
 profile::idp::delegated_authenticators:
 - auto_redirect_type: SERVER
   client_name: WMF_Production
